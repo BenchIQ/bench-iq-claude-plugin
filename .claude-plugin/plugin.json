@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "bench-iq",
+  "displayName": "Bench IQ",
+  "version": "1.3.0",
+  "description": "Go beyond written opinions. Bench IQ analyzes court transcripts and filings to show you what persuades your judge.",
+  "author": {
+    "name": "Bench IQ"
+  },
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://benchiq.com/claude",
+  "privacyPolicyUrl": "https://benchiq.com/privacy-policy",
+  "termsOfServiceUrl": "https://benchiq.com/terms-of-service"
+}
